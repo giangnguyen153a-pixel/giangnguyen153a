@@ -1,0 +1,6 @@
+username,password,firstname,lastname,email,profile_field_madinhdanh,profile_field_khoa,profile_field_nganh,profile_field_nienkhoa,profile_field_loaitaikhoan
+nv010,Test@2026Nv10,An,Nguyễn Văn,nv010@example.com,NV010,Không áp dụng,Không áp dụng,Không áp dụng,Nhân viên
+gv010,Test@2026Gv10,Bình,Trần Thị,gv010@example.com,GV010,Công nghệ Thông tin,Không áp dụng,Không áp dụng,Giảng viên
+gv011,Test@2026Gv11,Cường,Lê Văn,gv011@example.com,GV011,Kinh tế,Không áp dụng,Không áp dụng,Giảng viên
+gv012,Test@2026Gv12,Dũng,Phạm Văn,gv012@example.com,GV012,Công nghệ Thông tin,Khoa học Máy tính,Không áp dụng,Giảng viên
+gv013,Test@2026Gv13,Hà,Võ Thị,gv013@example.com,GV013,Kinh tế,Kế toán,Không áp dụng,Giảng viên

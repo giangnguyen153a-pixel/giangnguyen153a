@@ -1,0 +1,33 @@
+shortname,fullname,category_idnumber,idnumber,format,summary,enrolment_1,enrolment_1_cohortidnumber,enrolment_1_role
+K2026-KHMT-NMLT,Nhập môn Lập trình (K2026 - KHMT),KHMT,K2026-KHMT-NMLT,topics,Học phần cơ sở ngành Khoa học Máy tính dành cho khóa 2026.,cohort,K2026-KHMT,student
+K2026-KHMT-TRR,Toán rời rạc (K2026 - KHMT),KHMT,K2026-KHMT-TRR,topics,Học phần cơ sở ngành Khoa học Máy tính dành cho khóa 2026.,cohort,K2026-KHMT,student
+K2025-KHMT-CTDL,Cấu trúc dữ liệu và Giải thuật (K2025 - KHMT),KHMT,K2025-KHMT-CTDL,topics,Học phần chuyên ngành Khoa học Máy tính dành cho khóa 2025.,cohort,K2025-KHMT,student
+K2025-KHMT-HDH,Hệ điều hành (K2025 - KHMT),KHMT,K2025-KHMT-HDH,topics,Học phần chuyên ngành Khoa học Máy tính dành cho khóa 2025.,cohort,K2025-KHMT,student
+K2024-KHMT-TTNT,Trí tuệ nhân tạo (K2024 - KHMT),KHMT,K2024-KHMT-TTNT,topics,Học phần chuyên sâu ngành Khoa học Máy tính dành cho khóa 2024.,cohort,K2024-KHMT,student
+K2024-KHMT-HMAY,Học máy ứng dụng (K2024 - KHMT),KHMT,K2024-KHMT-HMAY,topics,Học phần chuyên sâu ngành Khoa học Máy tính dành cho khóa 2024.,cohort,K2024-KHMT,student
+K2023-KHMT-TGMT,Thị giác Máy tính (K2023 - KHMT),KHMT,K2023-KHMT-TGMT,topics,Học phần định hướng nâng cao ngành Khoa học Máy tính dành cho khóa 2023.,cohort,K2023-KHMT,student
+K2023-KHMT-XLNN,Xử lý Ngôn ngữ Tự nhiên (K2023 - KHMT),KHMT,K2023-KHMT-XLNN,topics,Học phần định hướng nâng cao ngành Khoa học Máy tính dành cho khóa 2023.,cohort,K2023-KHMT,student
+K2026-HTTT-CSDL,Cơ sở dữ liệu (K2026 - HTTT),HTTT,K2026-HTTT-CSDL,topics,Học phần cơ sở ngành Hệ thống Thông tin dành cho khóa 2026.,cohort,K2026-HTTT,student
+K2026-HTTT-NMHT,Nhập môn Hệ thống Thông tin (K2026 - HTTT),HTTT,K2026-HTTT-NMHT,topics,Học phần cơ sở ngành Hệ thống Thông tin dành cho khóa 2026.,cohort,K2026-HTTT,student
+K2025-HTTT-PTTK,Phân tích và Thiết kế Hệ thống (K2025 - HTTT),HTTT,K2025-HTTT-PTTK,topics,Học phần chuyên ngành Hệ thống Thông tin dành cho khóa 2025.,cohort,K2025-HTTT,student
+K2025-HTTT-HQTCSDL,Hệ quản trị Cơ sở dữ liệu (K2025 - HTTT),HTTT,K2025-HTTT-HQTCSDL,topics,Học phần chuyên ngành Hệ thống Thông tin dành cho khóa 2025.,cohort,K2025-HTTT,student
+K2024-HTTT-ERP,Hoạch định Nguồn lực Doanh nghiệp - ERP (K2024 - HTTT),HTTT,K2024-HTTT-ERP,topics,Học phần chuyên sâu ngành Hệ thống Thông tin dành cho khóa 2024.,cohort,K2024-HTTT,student
+K2024-HTTT-KPDL,Khai phá dữ liệu và Kinh doanh thông minh (K2024 - HTTT),HTTT,K2024-HTTT-KPDL,topics,Học phần chuyên sâu ngành Hệ thống Thông tin dành cho khóa 2024.,cohort,K2024-HTTT,student
+K2023-HTTT-ATHT,An toàn và Bảo mật Hệ thống Thông tin (K2023 - HTTT),HTTT,K2023-HTTT-ATHT,topics,Học phần định hướng nâng cao ngành Hệ thống Thông tin dành cho khóa 2023.,cohort,K2023-HTTT,student
+K2023-HTTT-QTDA,Quản trị Dự án Hệ thống Thông tin (K2023 - HTTT),HTTT,K2023-HTTT-QTDA,topics,Học phần định hướng nâng cao ngành Hệ thống Thông tin dành cho khóa 2023.,cohort,K2023-HTTT,student
+K2026-QTKD-QTH,Quản trị học (K2026 - QTKD),QTKD,K2026-QTKD-QTH,topics,Học phần cơ sở ngành Quản trị Kinh doanh dành cho khóa 2026.,cohort,K2026-QTKD,student
+K2026-QTKD-KTVM,Kinh tế vi mô (K2026 - QTKD),QTKD,K2026-QTKD-KTVM,topics,Học phần cơ sở ngành Quản trị Kinh doanh dành cho khóa 2026.,cohort,K2026-QTKD,student
+K2025-QTKD-MKT,Marketing căn bản (K2025 - QTKD),QTKD,K2025-QTKD-MKT,topics,Học phần chuyên ngành Quản trị Kinh doanh dành cho khóa 2025.,cohort,K2025-QTKD,student
+K2025-QTKD-QTNL,Quản trị Nguồn nhân lực (K2025 - QTKD),QTKD,K2025-QTKD-QTNL,topics,Học phần chuyên ngành Quản trị Kinh doanh dành cho khóa 2025.,cohort,K2025-QTKD,student
+K2024-QTKD-QTCL,Quản trị Chiến lược (K2024 - QTKD),QTKD,K2024-QTKD-QTCL,topics,Học phần chuyên sâu ngành Quản trị Kinh doanh dành cho khóa 2024.,cohort,K2024-QTKD,student
+K2024-QTKD-QTVH,Quản trị Vận hành và Chuỗi cung ứng (K2024 - QTKD),QTKD,K2024-QTKD-QTVH,topics,Học phần chuyên sâu ngành Quản trị Kinh doanh dành cho khóa 2024.,cohort,K2024-QTKD,student
+K2023-QTKD-KDQT,Kinh doanh Quốc tế (K2023 - QTKD),QTKD,K2023-QTKD-KDQT,topics,Học phần định hướng nâng cao ngành Quản trị Kinh doanh dành cho khóa 2023.,cohort,K2023-QTKD,student
+K2023-QTKD-QTRR,Quản trị Rủi ro Doanh nghiệp (K2023 - QTKD),QTKD,K2023-QTKD-QTRR,topics,Học phần định hướng nâng cao ngành Quản trị Kinh doanh dành cho khóa 2023.,cohort,K2023-QTKD,student
+K2026-KeToan-NLKT,Nguyên lý Kế toán (K2026 - Kế toán),KeToan,K2026-KeToan-NLKT,topics,Học phần cơ sở ngành Kế toán dành cho khóa 2026.,cohort,K2026-KeToan,student
+K2026-KeToan-KTVM,Kinh tế vĩ mô (K2026 - Kế toán),KeToan,K2026-KeToan-KTVM,topics,Học phần cơ sở ngành Kế toán dành cho khóa 2026.,cohort,K2026-KeToan,student
+K2025-KeToan-KTTC1,Kế toán Tài chính 1 (K2025 - Kế toán),KeToan,K2025-KeToan-KTTC1,topics,Học phần chuyên ngành Kế toán dành cho khóa 2025.,cohort,K2025-KeToan,student
+K2025-KeToan-KTQT,Kế toán Quản trị (K2025 - Kế toán),KeToan,K2025-KeToan-KTQT,topics,Học phần chuyên ngành Kế toán dành cho khóa 2025.,cohort,K2025-KeToan,student
+K2024-KeToan-KIEMTOAN,Kiểm toán căn bản (K2024 - Kế toán),KeToan,K2024-KeToan-KIEMTOAN,topics,Học phần chuyên sâu ngành Kế toán dành cho khóa 2024.,cohort,K2024-KeToan,student
+K2024-KeToan-PTTCDN,Phân tích Báo cáo Tài chính (K2024 - Kế toán),KeToan,K2024-KeToan-PTTCDN,topics,Học phần chuyên sâu ngành Kế toán dành cho khóa 2024.,cohort,K2024-KeToan,student
+K2023-KeToan-THUE,Kế toán Thuế (K2023 - Kế toán),KeToan,K2023-KeToan-THUE,topics,Học phần định hướng nâng cao ngành Kế toán dành cho khóa 2023.,cohort,K2023-KeToan,student
+K2023-KeToan-KTTC2,Kế toán Tài chính 2 (K2023 - Kế toán),KeToan,K2023-KeToan-KTTC2,topics,Học phần định hướng nâng cao ngành Kế toán dành cho khóa 2023.,cohort,K2023-KeToan,student

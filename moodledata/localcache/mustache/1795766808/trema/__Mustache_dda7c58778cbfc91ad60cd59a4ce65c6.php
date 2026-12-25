@@ -1,0 +1,406 @@
+<?php
+
+class __Mustache_dda7c58778cbfc91ad60cd59a4ce65c6 extends \Mustache\Template
+{
+    private $lambdaHelper;
+    protected $strictCallables = true;
+
+    public function renderInternal(\Mustache\Context $context, $indent = '')
+    {
+        $this->lambdaHelper = new \Mustache\LambdaHelper($this->mustache, $context);
+        $buffer = '';
+
+        $buffer .= $indent . '<div class="alert ';
+        $blockFunction = $context->findInBlock('alertclass');
+        if (is_callable($blockFunction)) {
+            $buffer .= call_user_func($blockFunction, $context);
+        } else {
+            $buffer .= 'alert-secondary';
+        }
+        $buffer .= ' alert-block fade in ';
+        $value = $this->resolveValue($context->find('extraclasses'), $context);
+        $buffer .= ($value === null ? '' : call_user_func($this->mustache->getEscape(), $value));
+        $buffer .= ' ';
+        $value = $context->find('closebutton');
+        $buffer .= $this->section53bca60b6e3724bf520a7dc0d7e91a16($context, $indent, $value);
+        $buffer .= '" ';
+        $value = $context->find('announce');
+        $buffer .= $this->section9475860da7a90ce0c1cbee01b0f651f9($context, $indent, $value);
+        $buffer .= '>
+';
+        $value = $context->find('title');
+        $buffer .= $this->sectionE27913f1b81e45510d3d6c324522f66e($context, $indent, $value);
+        $buffer .= $indent . '    ';
+        $value = $this->resolveValue($context->find('message'), $context);
+        $buffer .= ($value === null ? '' : $value);
+        $buffer .= '
+';
+        $buffer .= $indent . '    ';
+        $value = $context->find('closebutton');
+        $buffer .= $this->section675a6248dce9d6eff0f836edb3a4d907($context, $indent, $value);
+        $buffer .= '
+';
+        $buffer .= $indent . '</div>
+';
+
+        return $buffer;
+    }
+
+    private function section53bca60b6e3724bf520a7dc0d7e91a16(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = 'alert-dismissible';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= 'alert-dismissible';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function section9475860da7a90ce0c1cbee01b0f651f9(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = ' role="alert" data-aria-autofocus="true"';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= ' role="alert" data-aria-autofocus="true"';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function sectionB4b6c783486c94dfd5d81ddce762c71b(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = '{{icon}}, {{component}}';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $value = $this->resolveValue($context->find('icon'), $context);
+                $buffer .= ($value === null ? '' : call_user_func($this->mustache->getEscape(), $value));
+                $buffer .= ', ';
+                $value = $this->resolveValue($context->find('component'), $context);
+                $buffer .= ($value === null ? '' : call_user_func($this->mustache->getEscape(), $value));
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function section8fd2a85eda61c1c5922d8353dff8ee6a(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = '
+                <span>
+                    {{#pix}}{{icon}}, {{component}}{{/pix}}
+                </span>
+            ';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= $indent . '                <span>
+';
+                $buffer .= $indent . '                    ';
+                $value = $context->find('pix');
+                $buffer .= $this->sectionB4b6c783486c94dfd5d81ddce762c71b($context, $indent, $value);
+                $buffer .= '
+';
+                $buffer .= $indent . '                </span>
+';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function sectionE6922901afa7b60d3ce7403587f8d6c3(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = '{{.}}';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $value = $this->resolveValue($context->last(), $context);
+                $buffer .= ($value === null ? '' : call_user_func($this->mustache->getEscape(), $value));
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function sectionE27913f1b81e45510d3d6c324522f66e(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = '
+        <div class="mb-2 mt-1 d-flex alert-heading">
+            {{#titleicon}}
+                <span>
+                    {{#pix}}{{icon}}, {{component}}{{/pix}}
+                </span>
+            {{/titleicon}}
+            <h{{#headinglevel}}{{.}}{{/headinglevel}}{{^headinglevel}}3{{/headinglevel}} class="h6 mb-0">
+                <span class="align-middle">{{.}}</span>
+            </h{{#headinglevel}}{{.}}{{/headinglevel}}{{^headinglevel}}3{{/headinglevel}}>
+        </div>
+    ';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= $indent . '        <div class="mb-2 mt-1 d-flex alert-heading">
+';
+                $value = $context->find('titleicon');
+                $buffer .= $this->section8fd2a85eda61c1c5922d8353dff8ee6a($context, $indent, $value);
+                $buffer .= $indent . '            <h';
+                $value = $context->find('headinglevel');
+                $buffer .= $this->sectionE6922901afa7b60d3ce7403587f8d6c3($context, $indent, $value);
+                $value = $context->find('headinglevel');
+                if (empty($value)) {
+                    
+                    $buffer .= '3';
+                }
+                $buffer .= ' class="h6 mb-0">
+';
+                $buffer .= $indent . '                <span class="align-middle">';
+                $value = $this->resolveValue($context->last(), $context);
+                $buffer .= ($value === null ? '' : call_user_func($this->mustache->getEscape(), $value));
+                $buffer .= '</span>
+';
+                $buffer .= $indent . '            </h';
+                $value = $context->find('headinglevel');
+                $buffer .= $this->sectionE6922901afa7b60d3ce7403587f8d6c3($context, $indent, $value);
+                $value = $context->find('headinglevel');
+                if (empty($value)) {
+                    
+                    $buffer .= '3';
+                }
+                $buffer .= '>
+';
+                $buffer .= $indent . '        </div>
+';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function section62fce6eb1e22a38c9f1bd33645ed3cc6(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = 'dismissnotification, core';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= 'dismissnotification, core';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+    private function section675a6248dce9d6eff0f836edb3a4d907(\Mustache\Context $context, $indent, $value)
+    {
+        $buffer = '';
+    
+        if (is_object($value) && is_callable($value)) {
+            $source = '{{!
+    }}<button type="button" class="btn-close" data-bs-dismiss="alert">
+        <span class="visually-hidden">{{#str}}dismissnotification, core{{/str}}</span>
+    </button>{{!
+    }}';
+            $value = call_user_func($value, $source, $this->lambdaHelper);
+    
+            if ($value instanceof \Mustache\RenderedString) {
+                return $value->getValue();
+            }
+    
+            if (is_string($value)) {
+                if (strpos($value, '{{') === false) {
+                    return $value;
+                }
+    
+                return $this->mustache
+                    ->loadLambda($value)
+                    ->renderInternal($context);
+            }
+        }
+    
+        if (!empty($value)) {
+            $values = $this->isIterable($value) ? $value : [$value];
+            foreach ($values as $value) {
+                $context->push($value);
+                
+                $buffer .= '<button type="button" class="btn-close" data-bs-dismiss="alert">
+';
+                $buffer .= $indent . '        <span class="visually-hidden">';
+                $value = $context->find('str');
+                $buffer .= $this->section62fce6eb1e22a38c9f1bd33645ed3cc6($context, $indent, $value);
+                $buffer .= '</span>
+';
+                $buffer .= $indent . '    </button>';
+                $context->pop();
+            }
+        }
+    
+        return $buffer;
+    }
+
+}

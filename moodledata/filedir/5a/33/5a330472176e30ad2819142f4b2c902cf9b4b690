@@ -1,0 +1,5 @@
+username,password,firstname,lastname,email,profile_field_madinhdanh,profile_field_khoa,profile_field_nganh,profile_field_nienkhoa,profile_field_loaitaikhoan
+sv2026011,Test@2026Sv11,An,Nguyễn Văn,sv2026011@example.com,SV2026011,Công nghệ Thông tin,Khoa học Máy tính,2026-2030,Sinh viên
+sv2026012,Test@2026Sv12,Bình,Trần Thị,sv2026012@example.com,SV2026012,Công nghệ Thông tin,Hệ thống Thông tin,2026-2030,Sinh viên
+sv2026013,Test@2026Sv13,Chi,Lê Thị,sv2026013@example.com,SV2026013,Kinh tế,Quản trị Kinh doanh,2026-2030,Sinh viên
+sv2026014,Test@2026Sv14,Dũng,Phạm Văn,sv2026014@example.com,SV2026014,Kinh tế,Kế toán,2026-2030,Sinh viên

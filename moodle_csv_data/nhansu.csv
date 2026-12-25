@@ -1,0 +1,22 @@
+username,password,firstname,lastname,email,profile_field_madinhdanh,profile_field_khoa,profile_field_nganh,profile_field_nienkhoa,profile_field_loaitaikhoan
+nv021,Test@2026Nv21,Minh,Nguyễn Hoàng,nv021@example.com,NV021,Không áp dụng,Không áp dụng,Không áp dụng,Nhân viên
+nv022,Test@2026Nv22,Lan,Trần Thị Ngọc,nv022@example.com,NV022,Không áp dụng,Không áp dụng,Không áp dụng,Nhân viên
+nv023,Test@2026Nv23,Tuấn,Lê Anh,nv023@example.com,NV023,Không áp dụng,Không áp dụng,Không áp dụng,Nhân viên
+gv021,Test@2026Gv21,Hùng,Phạm Mạnh,gv021@example.com,GV021,Công nghệ Thông tin,Khoa học Máy tính,Không áp dụng,Giảng viên
+gv022,Test@2026Gv22,Thảo,Vũ Thị Phương,gv022@example.com,GV022,Công nghệ Thông tin,Khoa học Máy tính,Không áp dụng,Giảng viên
+gv023,Test@2026Gv23,Cường,Nguyễn Quốc,gv023@example.com,GV023,Công nghệ Thông tin,Khoa học Máy tính,Không áp dụng,Giảng viên
+gv024,Test@2026Gv24,Khoa,Đặng Đăng,gv024@example.com,GV024,Công nghệ Thông tin,Hệ thống Thông tin,Không áp dụng,Giảng viên
+gv025,Test@2026Gv25,Hương,Bùi Thị Thu,gv025@example.com,GV025,Công nghệ Thông tin,Hệ thống Thông tin,Không áp dụng,Giảng viên
+gv026,Test@2026Gv26,Dũng,Trần Tiến,gv026@example.com,GV026,Công nghệ Thông tin,Hệ thống Thông tin,Không áp dụng,Giảng viên
+gv027,Test@2026Gv27,Nam,Đỗ Hoài,gv027@example.com,GV027,Kinh tế,Quản trị Kinh doanh,Không áp dụng,Giảng viên
+gv028,Test@2026Gv28,Trang,Hồ Thị Minh,gv028@example.com,GV028,Kinh tế,Quản trị Kinh doanh,Không áp dụng,Giảng viên
+gv029,Test@2026Gv29,Vinh,Lê Quang,gv029@example.com,GV029,Kinh tế,Quản trị Kinh doanh,Không áp dụng,Giảng viên
+gv030,Test@2026Gv30,Sơn,Ngô Thái,gv030@example.com,GV030,Kinh tế,Kế toán,Không áp dụng,Giảng viên
+gv031,Test@2026Gv31,Yến,Dương Thị Hải,gv031@example.com,GV031,Kinh tế,Kế toán,Không áp dụng,Giảng viên
+gv032,Test@2026Gv32,Oanh,Phan Thị Kim,gv032@example.com,GV032,Kinh tế,Kế toán,Không áp dụng,Giảng viên
+gv033,Test@2026Gv33,Long,Lý Bảo,gv033@example.com,GV033,Ngoại ngữ,Không áp dụng,Không áp dụng,Giảng viên
+gv034,Test@2026Gv34,Mai,Trịnh Thị Tuyết,gv034@example.com,GV034,Ngoại ngữ,Không áp dụng,Không áp dụng,Giảng viên
+gv035,Test@2026Gv35,Chi,Đinh Thị Lan,gv035@example.com,GV035,Học phần chung,Không áp dụng,Không áp dụng,Giảng viên
+gv036,Test@2026Gv36,Hà,Phạm Thu,gv036@example.com,GV036,Học phần chung,Không áp dụng,Không áp dụng,Giảng viên
+gv037,Test@2026Gv37,Bình,Hoàng Thanh,gv037@example.com,GV037,Công nghệ Thông tin,Không áp dụng,Không áp dụng,Giảng viên
+gv038,Test@2026Gv38,Hạnh,Võ Thị Mỹ,gv038@example.com,GV038,Kinh tế,Không áp dụng,Không áp dụng,Giảng viên

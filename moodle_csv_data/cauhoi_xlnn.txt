@@ -1,0 +1,34 @@
+::XLNN_01:: Bước tách một đoạn văn bản dài thành các từ hoặc cụm từ có nghĩa trong NLP gọi là gì? {
+=Tokenization
+~Lemmatization
+~Stemming
+~POS Tagging
+}
+
+::XLNN_02:: Thách thức lớn nhất khi tách từ tiếng Việt so với tiếng Anh là gì? {
+=Khoảng trắng ngăn cách âm tiết chứ không phải ranh giới từ ghép
+~Tiếng Việt không có dấu câu
+~Bảng chữ cái tiếng Việt có quá nhiều ký tự
+~Tiếng Việt không phân biệt chữ hoa chữ thường
+}
+
+::XLNN_03:: Trong mô hình Bag-of-Words (BoW), thông tin nào của văn bản bị loại bỏ? {
+=Thứ tự xuất hiện và ngữ pháp của từ trong câu
+~Tần suất xuất hiện của từng từ
+~Kích thước tập từ vựng
+~Số lượng từ trong văn bản
+}
+
+::XLNN_04:: Kiến trúc nào giúp mô hình BERT và GPT xử lý song song toàn bộ chuỗi đầu vào? {
+=Self-Attention (Transformer)
+~Recurrent Neural Network (RNN)
+~Hidden Markov Model (HMM)
+~Convolutional Neural Network (CNN)
+}
+
+::XLNN_05:: Mô hình ngôn ngữ tiền huấn luyện nổi tiếng dành riêng cho tiếng Việt của VinAI là gì? {
+=PhoBERT
+~ViGPT
+~VnCoreNLP
+~Underthesea
+}

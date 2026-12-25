@@ -1,0 +1,51 @@
+username,password,firstname,lastname,email,profile_field_madinhdanh,profile_field_khoa,profile_field_nganh,profile_field_nienkhoa,profile_field_loaitaikhoan,cohort1
+sv2026021,Test@2026Sv21,Anh,Nguyễn Tuấn,sv2026021@example.com,SV2026021,Công nghệ Thông tin,Khoa học Máy tính,2026-2030,Sinh viên,K2026-KHMT
+sv2026022,Test@2026Sv22,Bảo,Trần Gia,sv2026022@example.com,SV2026022,Công nghệ Thông tin,Khoa học Máy tính,2026-2030,Sinh viên,K2026-KHMT
+sv2026023,Test@2026Sv23,Châu,Lê Minh,sv2026023@example.com,SV2026023,Công nghệ Thông tin,Khoa học Máy tính,2026-2030,Sinh viên,K2026-KHMT
+sv2026024,Test@2026Sv24,Duy,Phạm Khánh,sv2026024@example.com,SV2026024,Công nghệ Thông tin,Khoa học Máy tính,2026-2030,Sinh viên,K2026-KHMT
+sv2026025,Test@2026Sv25,Đạt,Hoàng Tiến,sv2026025@example.com,SV2026025,Công nghệ Thông tin,Hệ thống Thông tin,2026-2030,Sinh viên,K2026-HTTT
+sv2026026,Test@2026Sv26,Giang,Phan Thị Hương,sv2026026@example.com,SV2026026,Công nghệ Thông tin,Hệ thống Thông tin,2026-2030,Sinh viên,K2026-HTTT
+sv2026027,Test@2026Sv27,Hải,Vũ Đức,sv2026027@example.com,SV2026027,Công nghệ Thông tin,Hệ thống Thông tin,2026-2030,Sinh viên,K2026-HTTT
+sv2026028,Test@2026Sv28,Hân,Đặng Ngọc Bảo,sv2026028@example.com,SV2026028,Kinh tế,Quản trị Kinh doanh,2026-2030,Sinh viên,K2026-QTKD
+sv2026029,Test@2026Sv29,Hiếu,Bùi Trung,sv2026029@example.com,SV2026029,Kinh tế,Quản trị Kinh doanh,2026-2030,Sinh viên,K2026-QTKD
+sv2026030,Test@2026Sv30,Hoàng,Đỗ Minh,sv2026030@example.com,SV2026030,Kinh tế,Quản trị Kinh doanh,2026-2030,Sinh viên,K2026-QTKD
+sv2026031,Test@2026Sv31,Huy,Hồ Quốc,sv2026031@example.com,SV2026031,Kinh tế,Kế toán,2026-2030,Sinh viên,K2026-KeToan
+sv2026032,Test@2026Sv32,Khánh,Ngô Nam,sv2026032@example.com,SV2026032,Kinh tế,Kế toán,2026-2030,Sinh viên,K2026-KeToan
+sv2026033,Test@2026Sv33,Kiên,Dương Trung,sv2026033@example.com,SV2026033,Kinh tế,Kế toán,2026-2030,Sinh viên,K2026-KeToan
+sv2025021,Test@2025Sv21,Lâm,Lý Tùng,sv2025021@example.com,SV2025021,Công nghệ Thông tin,Khoa học Máy tính,2025-2029,Sinh viên,K2025-KHMT
+sv2025022,Test@2025Sv22,Linh,Trịnh Thị Thùy,sv2025022@example.com,SV2025022,Công nghệ Thông tin,Khoa học Máy tính,2025-2029,Sinh viên,K2025-KHMT
+sv2025023,Test@2025Sv23,Loan,Đinh Thị Kim,sv2025023@example.com,SV2025023,Công nghệ Thông tin,Khoa học Máy tính,2025-2029,Sinh viên,K2025-KHMT
+sv2025024,Test@2025Sv24,Ly,Võ Thị Khánh,sv2025024@example.com,SV2025024,Công nghệ Thông tin,Hệ thống Thông tin,2025-2029,Sinh viên,K2025-HTTT
+sv2025025,Test@2025Sv25,Mạnh,Trương Văn,sv2025025@example.com,SV2025025,Công nghệ Thông tin,Hệ thống Thông tin,2025-2029,Sinh viên,K2025-HTTT
+sv2025026,Test@2025Sv26,My,Nguyễn Hà,sv2025026@example.com,SV2025026,Công nghệ Thông tin,Hệ thống Thông tin,2025-2029,Sinh viên,K2025-HTTT
+sv2025027,Test@2025Sv27,Ngân,Trần Thị Kim,sv2025027@example.com,SV2025027,Công nghệ Thông tin,Hệ thống Thông tin,2025-2029,Sinh viên,K2025-HTTT
+sv2025028,Test@2025Sv28,Nghĩa,Lê Trọng,sv2025028@example.com,SV2025028,Kinh tế,Quản trị Kinh doanh,2025-2029,Sinh viên,K2025-QTKD
+sv2025029,Test@2025Sv29,Ngọc,Phạm Thị Bích,sv2025029@example.com,SV2025029,Kinh tế,Quản trị Kinh doanh,2025-2029,Sinh viên,K2025-QTKD
+sv2025030,Test@2025Sv30,Nguyên,Hoàng Khôi,sv2025030@example.com,SV2025030,Kinh tế,Quản trị Kinh doanh,2025-2029,Sinh viên,K2025-QTKD
+sv2025031,Test@2025Sv31,Nhân,Phan Thành,sv2025031@example.com,SV2025031,Kinh tế,Kế toán,2025-2029,Sinh viên,K2025-KeToan
+sv2025032,Test@2025Sv32,Nhi,Vũ Thị Yến,sv2025032@example.com,SV2025032,Kinh tế,Kế toán,2025-2029,Sinh viên,K2025-KeToan
+sv2025033,Test@2025Sv33,Nhung,Đặng Thị Hồng,sv2025033@example.com,SV2025033,Kinh tế,Kế toán,2025-2029,Sinh viên,K2025-KeToan
+sv2024021,Test@2024Sv21,Phát,Bùi Tấn,sv2024021@example.com,SV2024021,Công nghệ Thông tin,Khoa học Máy tính,2024-2028,Sinh viên,K2024-KHMT
+sv2024022,Test@2024Sv22,Phong,Đỗ Thanh,sv2024022@example.com,SV2024022,Công nghệ Thông tin,Khoa học Máy tính,2024-2028,Sinh viên,K2024-KHMT
+sv2024023,Test@2024Sv23,Phúc,Hồ Thiên,sv2024023@example.com,SV2024023,Công nghệ Thông tin,Khoa học Máy tính,2024-2028,Sinh viên,K2024-KHMT
+sv2024024,Test@2024Sv24,Phương,Ngô Thị Thanh,sv2024024@example.com,SV2024024,Công nghệ Thông tin,Hệ thống Thông tin,2024-2028,Sinh viên,K2024-HTTT
+sv2024025,Test@2024Sv25,Quân,Dương Minh,sv2024025@example.com,SV2024025,Công nghệ Thông tin,Hệ thống Thông tin,2024-2028,Sinh viên,K2024-HTTT
+sv2024026,Test@2024Sv26,Quang,Lý Nhật,sv2024026@example.com,SV2024026,Công nghệ Thông tin,Hệ thống Thông tin,2024-2028,Sinh viên,K2024-HTTT
+sv2024027,Test@2024Sv27,Quyên,Trịnh Thị Lệ,sv2024027@example.com,SV2024027,Kinh tế,Quản trị Kinh doanh,2024-2028,Sinh viên,K2024-QTKD
+sv2024028,Test@2024Sv28,Quỳnh,Đinh Thị Như,sv2024028@example.com,SV2024028,Kinh tế,Quản trị Kinh doanh,2024-2028,Sinh viên,K2024-QTKD
+sv2024029,Test@2024Sv29,Tâm,Võ Minh,sv2024029@example.com,SV2024029,Kinh tế,Quản trị Kinh doanh,2024-2028,Sinh viên,K2024-QTKD
+sv2024030,Test@2024Sv30,Tân,Trương Nhật,sv2024030@example.com,SV2024030,Kinh tế,Kế toán,2024-2028,Sinh viên,K2024-KeToan
+sv2024031,Test@2024Sv31,Thắng,Nguyễn Quyết,sv2024031@example.com,SV2024031,Kinh tế,Kế toán,2024-2028,Sinh viên,K2024-KeToan
+sv2024032,Test@2024Sv32,Thanh,Trần Thị Mỹ,sv2024032@example.com,SV2024032,Kinh tế,Kế toán,2024-2028,Sinh viên,K2024-KeToan
+sv2023021,Test@2023Sv21,Thành,Lê Công,sv2023021@example.com,SV2023021,Công nghệ Thông tin,Khoa học Máy tính,2023-2027,Sinh viên,K2023-KHMT
+sv2023022,Test@2023Sv22,Thiện,Phạm Đức,sv2023022@example.com,SV2023022,Công nghệ Thông tin,Khoa học Máy tính,2023-2027,Sinh viên,K2023-KHMT
+sv2023023,Test@2023Sv23,Thịnh,Hoàng Phúc,sv2023023@example.com,SV2023023,Công nghệ Thông tin,Khoa học Máy tính,2023-2027,Sinh viên,K2023-KHMT
+sv2023024,Test@2023Sv24,Thư,Phan Thị Anh,sv2023024@example.com,SV2023024,Công nghệ Thông tin,Hệ thống Thông tin,2023-2027,Sinh viên,K2023-HTTT
+sv2023025,Test@2023Sv25,Thương,Vũ Thị Hoài,sv2023025@example.com,SV2023025,Công nghệ Thông tin,Hệ thống Thông tin,2023-2027,Sinh viên,K2023-HTTT
+sv2023026,Test@2023Sv26,Tiến,Đặng Minh,sv2023026@example.com,SV2023026,Công nghệ Thông tin,Hệ thống Thông tin,2023-2027,Sinh viên,K2023-HTTT
+sv2023027,Test@2023Sv27,Toàn,Bùi Khánh,sv2023027@example.com,SV2023027,Kinh tế,Quản trị Kinh doanh,2023-2027,Sinh viên,K2023-QTKD
+sv2023028,Test@2023Sv28,Trâm,Đỗ Thị Bảo,sv2023028@example.com,SV2023028,Kinh tế,Quản trị Kinh doanh,2023-2027,Sinh viên,K2023-QTKD
+sv2023029,Test@2023Sv29,Trí,Hồ Minh,sv2023029@example.com,SV2023029,Kinh tế,Quản trị Kinh doanh,2023-2027,Sinh viên,K2023-QTKD
+sv2023030,Test@2023Sv30,Trinh,Ngô Thị Tuyết,sv2023030@example.com,SV2023030,Kinh tế,Kế toán,2023-2027,Sinh viên,K2023-KeToan
+sv2023031,Test@2023Sv31,Trung,Dương Thành,sv2023031@example.com,SV2023031,Kinh tế,Kế toán,2023-2027,Sinh viên,K2023-KeToan
+sv2023032,Test@2023Sv32,Vy,Lý Thị Thảo,sv2023032@example.com,SV2023032,Kinh tế,Kế toán,2023-2027,Sinh viên,K2023-KeToan
